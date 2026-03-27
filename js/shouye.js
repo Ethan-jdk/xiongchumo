@@ -53,6 +53,15 @@ for(var i=0;i<imglist.children.length;i++){
 	cir=num;
 	// circle控制小圆圈的播放
 	var cir=0;
+	function syncBannerSizes() {
+		bannerwidth = banner.offsetWidth;
+		for (var k = 0; k < imglist.children.length; k++) {
+			imglist.children[k].style.width = bannerwidth + 'px';
+		}
+		imglist.style.width = (imglist.children.length * bannerwidth) + 'px';
+		imglist.style.left = -num * bannerwidth + 'px';
+	}
+	syncBannerSizes();
 	
 	arrowr.addEventListener('click',function(){
 		if(num==imglist.children.length-1){
@@ -99,3 +108,4 @@ for(var i=0;i<imglist.children.length;i++){
 	var timer = setInterval(function(){
 		arrowr.click();
 	},2000)
+	window.addEventListener('resize', syncBannerSizes);
