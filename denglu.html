@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+		<link rel="stylesheet" type="text/css" href="css/denglu.css"/>
+		
+	</head>
+	<body>
+		<div class="box">
+			<div class="box-left">
+			</div>
+			<div class="box-right">
+				<h2>登录页面</h2 >
+				<ul>
+					<li>账号：<br><input class="zh" type="text" placeholder="用户名"/></li>
+					<li>密码：<br><input class="mm" type="password" placeholder="密码"></li>
+				</ul>
+				<button type="button"><a href="#">登录</a></button>
+			</div>
+		</div>
+		<script type="text/javascript">
+			// 右框事件
+			var zh = document.querySelector('.zh');
+			var mm = document.querySelector('.mm');
+			var bt1 = document.querySelector('button');
+			bt1.addEventListener('click',function(){
+				if(zh.value=='小尘'&&mm.value=='666666'){
+					//账号密码正确就实现页面跳转
+					 window.location.href='shouye.html';
+				}else if(zh.value==''&&mm.value!=''){
+					alert('请输入账号！')
+				}else if(zh.value!=''&&mm.value==''){
+					alert('请输入密码！')
+				}else if(zh.value==''&&mm.value==''){
+					alert('请输入账号与密码！');
+				}else{
+					alert('登录失败！账号或者密码错误！');
+				}
+			})
+			
+		</script>
+	</body>
+</html>

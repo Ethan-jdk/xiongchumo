@@ -1,0 +1,113 @@
+body{
+	min-width: 1280px;
+	max-width: 1980px;
+}
+.focus{
+	position: relative;
+	height: 829px;
+	background: url(../img/xiong-focus.jpg) no-repeat center;
+}
+.focus-b{
+	position: absolute;
+	width: 1060px;
+	left: 50%;
+	bottom: 80px;
+	margin-left: -530px;
+	font-size: 20px;color: #fff;
+}
+.jieshao{
+	background: url(../img/jieshao-all.jpg) no-repeat center;
+	margin: 0 auto;
+	height: 1460px;
+}
+.index3{
+	position: relative;
+	height: 2320px;
+	
+	margin: 0 auto;
+	background: url(../img/a10.jpg) no-repeat center;
+}
+.xtv{
+	position: absolute;
+	width: 274px;
+	height: 580px;
+}
+
+.xcm-xtv1,.xcm-xtv2,.xcm-xtv3{
+	top: 278px;
+}
+.xcm-xtv4,.xcm-xtv5,.xcm-xtv6{
+	top: 940px;
+}
+.xcm-xtv1,.xcm-xtv4{
+	left: 73px;
+}
+.xcm-xtv2,.xcm-xtv5{
+	left: 504px;
+}
+.xcm-xtv3,.xcm-xtv6{
+	left: 927px;
+}
+ .xtv-btn{
+	margin-top: 120px;
+	margin-left: 29px;
+}
+.xcm-xtv7,.xcm-xtv8{
+	position: absolute;
+	top: 2116px;
+}
+.xcm-xtv7{
+	left: 264px;
+}
+.xcm-xtv8{
+	left: 909px;
+}
+/* <!-- 电影头部？ --> */
+.ddy-top{
+	width: 1280px;
+	height: 90px;
+	margin: 50px auto;
+	background: url(../img/dianying-top.jpg) no-repeat center;
+}
+.ddy-botton{
+	position: relative;
+	height: 834px;
+	
+	background: url(../img/dianying1.jpg) no-repeat;
+}
+/* <!-- 电影？ 全定位--> */
+.ddy-botton .ddy{
+	position:absolute ;
+	top: 150px;
+}
+.ddy-botton .dy1-1{
+	left: -23px;
+}
+.ddy-botton .dy1-2{
+	left:200px;
+}
+.ddy-botton .dy1-3{
+	left: 420px;
+	top: 120px;
+}
+.ddy-botton .dy1-4{
+	position: absolute;
+	left: 80px;
+	top: 550px;
+}
+.ddy-botton h2{
+	position: absolute;
+	color: #fff;
+	font-size: 24px;
+	top: 120px;
+	right: 40px;
+}
+.ddy-botton p{
+	position: absolute;
+	top: 250px;
+	right: 40px;
+	width: 500px;
+	color: #fff;
+	font-size: 16px;
+	line-height: 28px;
+}

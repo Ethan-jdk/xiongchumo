@@ -1,0 +1,325 @@
+
+/* 轮播图模块制作 */
+.banner{
+	height: 645px;
+	margin-top: 20px;
+	position: relative;
+	overflow: hidden;
+}
+.banner img{
+	width: 1263px;
+	height: 645px;
+}
+.imglist{
+	width: 650%;
+	position: absolute;
+}
+.banner .imglist li{
+	float: left;
+	list-style: none;
+}
+/* 按钮 */
+.arrow-w{
+	position: absolute;
+	width: 50px;
+	height: 50px;
+	background-color: rgba(0,0,0,.3);
+	color: white;
+	cursor: pointer;
+	font-size: 33px;
+	top: 45%;
+	text-align: center;
+	line-height: 50px;
+	display: none;
+}
+.arrow-l{
+	left: 3%;
+}
+.arrow-r{
+	right: 3%;
+}
+/* 小圆点 */
+.circle {
+   position: absolute;
+   bottom: 2%;
+   right: 10%;
+ }
+ .circle li {
+   float: left;
+   width: 30px;
+   height: 30px;
+   border-radius: 50%;
+   background-color: #ffd859;
+   margin-left: 5px;
+   cursor: pointer;
+   list-style: none;
+ }
+ .circle .current{
+   background-color: #28b8ed;
+ }
+ /* 小方块制作  弹性布局*/
+ 
+ .container{
+ 	display: flex;
+ 	margin:100px auto;
+ 	justify-content: center;
+ 	align-items: center;
+ 	flex-direction: column;
+ }
+ .w1,.w2,.w3{
+ 	display: flex;
+ 	flex-direction: row;
+ }
+ .w1 .box1 a{
+ 	background: url(../img/box1-1.jpg) no-repeat ;
+ }
+ .w2 .box1 a{
+ 	background: url(../img/box3-3.jpg) no-repeat ;
+ }
+ .w3 .box1 a{
+ 	background: url(../img/box4-2.jpg) no-repeat ;
+ }
+ .box1 a{
+ 	width: 679px;
+ 	height: 284px;
+ 	display: inline-block;
+ 	background-color: green;
+ 	position: relative;
+ 	overflow: hidden;
+ 	color: #FFF;
+ 	flex: 3;
+ }
+ .box1 img{
+ 	position: absolute;
+ 	right: 0;
+ 	top: 0;
+ 	z-index: 98;
+ }
+ .w1 .box1 .d11{
+ 	background-color: #f27043;
+ }
+ .w2 .box1 .d11{
+ 	background-color:  #eba215;
+ }
+ .w3 .box1 .d11{
+ 	background-color: #28b8ed;
+ }
+ .box1 .d11{
+ 	position: absolute;
+ 	left: 453px;
+ 	top: 0;
+ 	width: 453px;
+ 	height: 284px;
+ 	
+ 	opacity: 0.9;
+ 	display: flex;
+ 	justify-content: center;
+ 	align-items: center;
+ 	box-sizing: border-box;
+ }
+ .box1 h4{
+ 	
+ 	padding: 0 30px; 
+ }
+ .box1 h3{
+ 	position: absolute;
+ 	right: 0;
+ 	top: 98px;
+ 	z-index: 99;
+ 	width: 175px;
+ 	font-size: 16px;
+ }
+ .box1 h3{
+ 	font-size: 14px;
+ }
+ .box1 a:hover .d11{
+ 	left: 0;
+ 	transition: 1s;
+ }
+ @keyframes le{
+ 	from{
+ 		transform: translateX(453px);
+ 	}
+ 	to{
+ 		transform: translateX(0px);
+ 	}
+ }
+ .w1 .box2 a{
+ 	background: url(../img/box2-2.jpg) no-repeat right;
+ }
+ .w2 .box2 a{
+ 	background: url(../img/box3-2.jpg) no-repeat right;
+ }
+ .w3 .box2 a{
+ 	background: url(../img/box4-4.jpg) no-repeat right;
+ }
+ .box2 a{
+ 	width: 453px;
+ 	height: 284px;
+ 	display: inline-block;
+ 	background-color: #008000;
+ 	
+ 	position: relative;
+ 	color: #fff;
+ 	flex: 2;
+ }
+ .box2 img{
+ 	position: absolute;
+ 	left: 0;
+ 	top: 0;
+ 	z-index: 97;
+ }
+ .w1 .box2 .d12{
+ 	background-color: #28b8ed;
+ }
+ .w2 .box2 .d12{
+ 	background-color: #84e472;
+ }
+ .w3 .box2 .d12{
+ 	background-color: #ffd859;
+ }
+ .box2 .d12{
+ 	position: absolute;
+ 	left: 0;
+ 	top: 0;
+ 	width: 232px;
+ 	height: 284px;
+ 	opacity: 0.9;
+ 	display: flex;
+ 	justify-content: center;
+ 	align-items: center;
+ 	box-sizing: border-box;
+ }
+ .box2 h4{
+ 	
+ 	padding: 0 30px; 
+ }
+ .box2 h3{
+ 	position: absolute;
+ 	left: 43px;
+ 	top: 107px;
+ 	z-index: 99;
+ 	font-size: 16px;
+ }
+ .box2 h3{
+ 	font-size: 14px;
+ }
+ .box2 a:hover .d12{
+ 	left: 221px;
+ 	transition: 1s;
+ }
+  .w2 .box2 img{
+ 	transform: rotate(180deg);
+ }
+ .w3 .box1 img{
+ 	transform: rotate(180deg);
+ } 
+ /* index1方块开发  照片平铺*/
+ .index1{
+	 height: 202px;
+	 background: url(../img/i1_bg.png) repeat center;
+	 display: flex;
+	 justify-content: center;
+	 flex-direction: column;
+	 align-items: center;
+ }
+ .index1 h3{
+	 font-size: 29px;
+ }
+ /* <!-- 最新资讯模块制作 --> */
+ 
+ .index2 .idex1{
+	 height: 196px;
+	 background: url(../img/i2_bg.png) repeat center;
+	 display: flex;
+	 justify-content: center;
+	 flex-direction: column;
+	 align-items: center;
+ }
+ .index2 .idex1 h3{
+	 font-size: 48px;
+ }
+ .idex2{
+	 display: flex;
+	 justify-content: center;
+	 align-items: center;
+	 width: 1280px;
+	 height: 809px;
+	 margin: 0 auto;
+	 position: relative;
+	 
+ }
+ 
+ 
+ 
+ .idex2 .img1{
+	width: 482px;
+	height: 804px;
+	position: relative;
+ }
+ .m2-yue{
+	 position: absolute;
+	 left: 191px;
+	 top: 220px;
+	 font-size: 23px;
+ }
+ .m2-ri{
+ 	 position: absolute;
+ 	 left: 255px;
+ 	 top: 220px;
+	 font-size: 23px;
+ }
+ .m2-n1{
+	 position: absolute;
+	 left:122px;
+	 top: 268px;
+	 font-size: 20px;
+	 width: 228px;
+ }
+ .nbg_img1{
+	 position: absolute;
+	 left:122px;
+	 top: 326px;
+	 width: 228px;
+	 height: 209px;
+	 background-color: green;
+	 background: url(../img/bg.png) no-repeat center;
+ }
+ 
+ 
+ 
+ 
+ 
+ .index-ri .ri-t{
+	 border: 2px solid  #ffd859;
+	 padding: 13px;
+	width: 708px;
+ }
+ .index-ri .ri-t img{
+	 width: 691px;
+	 height: 270px;
+	 padding-bottom: 20px;
+ }
+ .index-ri,.idex3  h2{
+	 font-size: 18px;
+	 cursor: pointer;
+ }
+ .index-ri,.idex3  p{
+	 font-size: 14px;
+	 text-indent: 1em;
+	 margin-top:15px;
+ }
+ .idex2 .ri-b{
+	 border: 2px solid dodgerblue;
+	 padding: 13px;
+	 margin-top: 40px;
+	 width: 708px;
+ }
+ .idex3{
+	 width: 1160px;
+	 height: 100px;
+	 border:2px solid #00AAFF;
+	 padding: 20px;
+	 margin: 10px auto;
+ }
+ 
