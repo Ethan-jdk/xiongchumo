@@ -40,13 +40,13 @@ body{
 	top: 940px;
 }
 .xcm-xtv1,.xcm-xtv4{
-	left: 73px;
+	left: 205px;
 }
 .xcm-xtv2,.xcm-xtv5{
-	left: 504px;
+	left: 636px;
 }
 .xcm-xtv3,.xcm-xtv6{
-	left: 927px;
+	left: 1059px;
 }
  .xtv-btn{
 	margin-top: 120px;
@@ -100,12 +100,12 @@ body{
 	color: #fff;
 	font-size: 24px;
 	top: 120px;
-	right: 40px;
+	right: 272px;
 }
 .ddy-botton p{
 	position: absolute;
 	top: 250px;
-	right: 40px;
+	right: 272px;
 	width: 500px;
 	color: #fff;
 	font-size: 16px;
